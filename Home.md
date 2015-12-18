@@ -42,6 +42,10 @@ bay|chao
 :princess:
 :sun_with_face:
 
->and were gonna be allright, dry yur tears and hold tight
+>and were gonna be allright, dry your tears and hold tight, cant you tell i¨ve got news for you sun is shinning and so are you.
+
+#1
+hola queeeeee taaaal amigos
+
 
 

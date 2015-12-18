@@ -37,3 +37,7 @@ bay|chao
 - [x] listo
 - [ ] todavia no
 - [x] ya
+
+:metal: 
+:princess:
+:sun_with_face:

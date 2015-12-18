@@ -41,3 +41,7 @@ bay|chao
 :metal: 
 :princess:
 :sun_with_face:
+
+>and were gonna be allright, dry yur tears and hold tight
+
+

@@ -14,3 +14,7 @@ liga [yahoo](http://www.yahoo.com)
 3. tal
 * hola
 * que
+
+As Grace Hooper said:
+>I´ve always been more interested 
+>in the future than in the past.

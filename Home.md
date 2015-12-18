@@ -33,3 +33,7 @@ hola|que
 ----|----
 tal|amigos
 bay|chao
+
+- [x] listo
+- [ ] todavia no
+- [x] ya
